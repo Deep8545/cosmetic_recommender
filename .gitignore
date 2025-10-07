@@ -26,8 +26,9 @@ coverage.xml
 .vscode/
 
 # Data files
-*.csv
+# Keep general CSV/XLSX out, but track the main dataset file explicitly
 *.xlsx
+!cosmetics.csv
 
 # OS files
 .DS_Store
